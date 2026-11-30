@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Charismatic Vlogs × GenZ Stays | Hostels, PGs &amp; Stays in Varanasi</title>
+<!-- NOTE: the reviews in the R array near the bottom are placeholders. Replace them with real reviews. -->
+<meta name="description" content="Safe girls’ and boys’ hostels, PGs, hotels, homestays and property deals across Varanasi. Watch our vlogs, then message us on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F5;--ink:#14213D;--mute:#4A5568;--card:#fff;--line:#D9E1E0;--gold:#F4A300;--goldink:#14213D;--teal:#0B7285;--tealsoft:#E1F1F3;--hero:#14213D;--heroink:#F3F6F5;--wa:#128C4A;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1322;--ink:#EEF1F7;--mute:#A8B2C5;--card:#162037;--line:#27324D;--teal:#4FC3D4;--tealsoft:#12303A;--hero:#0A0F1C;--heroink:#EEF1F7;--wa:#1FA85F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1322;--ink:#EEF1F7;--mute:#A8B2C5;--card:#162037;--line:#27324D;--teal:#4FC3D4;--tealsoft:#12303A;--hero:#0A0F1C;--heroink:#EEF1F7;--wa:#1FA85F;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Hind",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Hind",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:20}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:var(--hero);color:var(--heroink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none;white-space:nowrap}
+.brand small{font:500 13px "Hind";opacity:.75;margin-left:6px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:12px 22px;font:600 16px "Hind",sans-serif;text-decoration:none;cursor:pointer;background:var(--gold);color:var(--goldink)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.ghost{background:transparent;border:2px solid currentColor}
+.hero{background:var(--hero);color:var(--heroink);padding:56px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--gold) 0 18px,transparent 18px 28px)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:19px;max-width:34em;opacity:.9;margin:18px 0 26px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;opacity:.85}
+.trust li::before{content:"✓ ";color:var(--gold);font-weight:700}
+.finder{background:var(--card);color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.finder h2{font-size:24px;margin-bottom:4px}
+.finder p{margin:0 0 14px;color:var(--mute);font-size:15px}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+select,input[type=text],input[type=tel],textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:500;cursor:pointer}
+.chips input:checked+span{font-weight:700;color:var(--teal)}
+.finder .btn{width:100%;margin-top:18px;text-align:center}
+section{padding:72px 0}
+.sh{max-width:36em;margin-bottom:34px}
+.sh h2{font-size:clamp(28px,4.2vw,42px);font-weight:800;letter-spacing:-.01em}
+.sh p{color:var(--mute);margin:12px 0 0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.svc.big{grid-column:span 2;background:var(--teal);color:#fff;border:0}
+:root:not([data-theme="light"]) .svc.big{color:#06222A}
+@media (prefers-color-scheme:light){.svc.big{color:#fff}}
+.svc .ic{font-size:30px;line-height:1;display:block;margin-bottom:12px}
+.svc h3{font-size:22px;margin-bottom:6px}
+.svc p{margin:0;font-size:16px;color:var(--mute)}
+.svc.big p{color:inherit;opacity:.92}
+.facil{background:var(--tealsoft)}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.f{background:var(--card);border-radius:14px;padding:18px;border:1px solid var(--line);font-weight:600}
+.f span{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--hero),var(--teal));display:grid;place-items:center;color:#fff;font-size:40px;position:relative}
+.thumb b{position:absolute;left:12px;bottom:10px;font:600 13px "Hind";background:rgba(0,0,0,.45);padding:3px 10px;border-radius:999px}
+.vid div.t{padding:16px 18px 20px}
+.vid h3{font-size:19px;line-height:1.25}
+.vid p{margin:6px 0 0;font-size:15px;color:var(--mute)}
+.soon{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--hero);color:var(--heroink);border-radius:24px;padding:40px}
+.soon h2{font-size:clamp(26px,4vw,38px)}
+.soon p{opacity:.9}
+.places{display:flex;flex-wrap:wrap;gap:10px}
+.places span{border:1.5px dashed var(--gold);border-radius:999px;padding:8px 16px;font-weight:500}
+.ig{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.ig h2{font-size:28px}
+.ig p{margin:6px 0 0;color:var(--mute)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 0;color:var(--mute)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.cl a{display:block;margin:10px 0;font-weight:600;font-size:18px}
+.cl small{display:block;color:var(--mute);font-weight:400;font-size:14px}
+form.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+footer{background:var(--hero);color:var(--heroink);padding:34px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:18;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;border:2px solid var(--gold)}
+.icb{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff}
+.icb svg,.fi svg{width:24px;height:24px}
+.igb{background:linear-gradient(45deg,#E1306C,#C13584,#833AB4)}
+.ytb{background:#D62828}
+.fi{display:inline-flex;gap:14px}
+.fi a{display:inline-flex}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.gal svg{display:block;width:100%;height:auto}
+.gal figcaption{padding:10px 14px;font-weight:600;font-size:15px}
+.ar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ar span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:500;font-size:15px}
+.ah{font:800 19px "Bricolage Grotesque",sans-serif;margin:0 0 10px}
+.rv{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.rv blockquote{flex:0 0 min(330px,84%);scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.rv .s{color:var(--gold);letter-spacing:3px}
+.rv p{margin:8px 0 14px;font-size:16px}
+.rv cite{font-style:normal;font-weight:600;display:block}
+.rv small{color:var(--mute)}
+.about{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.about img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:5px solid var(--gold)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb span{position:relative}
+@media (max-width:860px){
+.gal{grid-template-columns:1fr 1fr}
+.about{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
+
+:root{--bg:#F4F6FC;--ink:#0B1226;--mute:#52607A;--line:#DCE2F0;--gold:#FFB020;--teal:#3347E0;--tealsoft:#E8ECFF;--hero:#0A1030;--grad:linear-gradient(120deg,#3347E0,#8A5CF6 55%,#FF9F43)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#060A18;--ink:#EAEEFB;--mute:#9AA6C4;--card:#0F1730;--line:#1E2A4D;--teal:#8CA0FF;--tealsoft:#0B1330;--hero:#040714}}
+:root[data-theme="dark"]{--bg:#060A18;--ink:#EAEEFB;--mute:#9AA6C4;--card:#0F1730;--line:#1E2A4D;--teal:#8CA0FF;--tealsoft:#0B1330;--hero:#040714}
+body{transition:background .4s,color .4s}
+.hero{background:radial-gradient(60% 80% at 85% 0,#3347E066,transparent),radial-gradient(50% 60% at 0 100%,#8A5CF666,transparent),var(--hero)}
+.hero .wrap{position:relative;z-index:1}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:fl 14s ease-in-out infinite alternate}
+.o1{width:320px;height:320px;background:#3347E0;top:-90px;right:12%}
+.o2{width:260px;height:260px;background:#FF9F43;bottom:-70px;left:8%;animation-delay:-6s}
+@keyframes fl{to{transform:translate(40px,30px) scale(1.15)}}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.badge{display:inline-block;border:1px solid #ffffff44;background:#ffffff14;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px;animation:up .7s both}
+.hero h1{animation:up .8s .1s both}.hero .lead{animation:up .8s .25s both}.hero .btn{animation:up .8s .4s both}.trust{animation:up .8s .55s both}.finder{animation:up .9s .3s both}
+.tg{width:42px;height:42px;border-radius:50%;border:1.5px solid #ffffff55;background:#ffffff14;color:inherit;font-size:19px;cursor:pointer;flex:none}
+.tg:hover{background:#ffffff30}
+.mq{overflow:hidden;background:var(--card);border-block:1px solid var(--line);padding:14px 0}
+.mqi{display:flex;gap:36px;width:max-content;animation:mq 45s linear infinite;font-weight:600;color:var(--mute)}
+.mq:hover .mqi{animation-play-state:paused}
+.mqi span::after{content:"✦";margin-left:36px;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.rv2{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease,box-shadow .3s}
+.rv2.in{opacity:1;transform:none}
+.rv2.in:hover{transform:translateY(-5px);box-shadow:0 14px 34px #3347E033}
+.vt{display:inline-block;background:var(--tealsoft);color:var(--teal);font-weight:600;font-size:13px;border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.thumb span{z-index:2;width:58px;height:58px;border-radius:50%;background:#ffffffe6;color:#14213D;font-size:22px;display:grid;place-items:center;transition:transform .3s}
+.vid:hover .thumb span{transform:scale(1.15)}
+.thumb img{z-index:1}.thumb b{z-index:2}
+.tw{animation:tw 3s ease-in-out infinite alternate}.tw2{animation-delay:-1.2s}.tw3{animation-delay:-2.1s}
+@keyframes tw{from{opacity:.35}to{opacity:1}}
+.bob{animation:bob 5s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(5px)}}
+.cta{background:var(--grad);color:#fff;border-radius:26px;padding:44px;text-align:center}
+.cta h2{font-size:clamp(28px,4.5vw,44px)}
+.cta p{max-width:34em;margin:12px auto 22px;opacity:.95}
+.cta .btn{background:#fff;color:#14213D}
+.sts{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 50px;margin-top:30px}
+.sts b{display:block;font:800 34px "Bricolage Grotesque",sans-serif}
+.sts small{font-size:14px;opacity:.92}
+.lib{background:#0A66C2}.xb{background:#111;border:1px solid #ffffff44}
+.fc{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;width:100%}
+.fc h4{margin:0 0 10px;font:800 16px "Bricolage Grotesque",sans-serif}
+.fc a{display:block;text-decoration:none;opacity:.85;margin:6px 0}
+.fc a:hover{color:var(--gold)}
+.fb{width:100%;border-top:1px solid #ffffff22;padding-top:16px;opacity:.8}
+@media (max-width:860px){.fc{grid-template-columns:1fr 1fr}.cta{padding:30px 20px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv2{opacity:1;transform:none}}
+@media (max-width:860px){
+nav{display:none}
+.hero .wrap,.soon,.contact{grid-template-columns:1fr}
+.services,.videos{grid-template-columns:1fr}
+.svc.big{grid-column:auto}
+.fgrid{grid-template-columns:1fr 1fr}
+section{padding:52px 0}
+.brand small{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></symbol><symbol id="yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#D62828"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="li" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V17M8 7.5v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10.5V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol></svg>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><img class="av" src="data:image/jpeg;base64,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" alt="Anup Yadav">Charismatic Vlogs<small>× GenZ Stays</small></a>
+<nav aria-label="Main"><ul><li><a href="#stays">Stays</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#areas">Areas</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#videos">Videos</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<button class="tg" id="tg" type="button" aria-label="Switch between day and night theme">🌙</button>
+<a class="btn wa" href="https://wa.me/919057890658" target="_blank" rel="noopener">WhatsApp us</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:84px">
+<i class="orb o1"></i><i class="orb o2"></i>
+<div class="wrap">
+<div>
+<span class="badge">✦ Hostels, PGs, hotels and homestays in Varanasi</span>
+<h1>Your safe, comfortable stay in Varanasi starts here.</h1>
+<p class="lead">GenZ Stays runs hostels and PGs for girls and boys, and helps you find hotels, homestays, rooms, flats and properties across every area of Varanasi, on a budget that makes sense.</p>
+<a class="btn" href="#contact">Talk to us</a>
+<a class="btn ghost" href="#videos" style="margin-left:8px">Watch our vlogs</a>
+<ul class="trust">
+<li>Safe girls’ hostels</li><li>AC and non-AC rooms</li><li>Wi-Fi and laundry</li><li>10% off first month at our hostels</li>
+</ul>
+</div>
+<form class="finder" id="finder" aria-labelledby="fh">
+<h2 id="fh">Tell us what you need</h2>
+<p>Pick your options and we’ll continue on WhatsApp.</p>
+<label for="who">Who is it for?</label>
+<select id="who"><option>Girls</option><option>Boys</option><option>Family or group</option><option>Working professional</option></select>
+<label for="kind">What are you looking for?</label>
+<select id="kind"><option>Hostel</option><option>PG</option><option>Hotel</option><option>Homestay</option><option>Room or flat on rent</option><option>Property deal (buy or sell)</option></select>
+<label for="ac">Room type</label>
+<select id="ac"><option>AC</option><option>Non-AC</option><option>Either is fine</option></select>
+<label>Extras</label>
+<div class="chips">
+<label><input type="checkbox" value="Wi-Fi"><span>Wi-Fi</span></label>
+<label><input type="checkbox" value="Laundry"><span>Laundry</span></label>
+<label><input type="checkbox" value="Food"><span>Food</span></label>
+</div>
+<label for="area">Preferred area (optional)</label>
+<input type="text" id="area" placeholder="e.g. near BHU, Assi, Lanka">
+<button class="btn wa" type="submit">Send on WhatsApp</button>
+</form>
+</div>
+</section>
+<div class="mq" aria-hidden="true"><div class="mqi" id="mqi"></div></div>
+
+<section id="stays">
+<div class="wrap">
+<div class="sh"><h2>One place for every kind of stay</h2><p>Whether you’re a student, a professional or a traveler, we’ll match you with the right place in the right location.</p></div>
+<div class="services">
+<div class="svc big"><span class="ic" aria-hidden="true">🏠</span><h3>Safest and secure girls’ hostels</h3><p>Our most-watched service. Secure buildings, comfortable rooms and a calm environment so girls and their families can feel at ease in Varanasi.</p></div>
+<div class="svc"><span class="ic" aria-hidden="true">🎒</span><h3>Boys’ hostels</h3><p>Affordable, reasonable and well-equipped, for students and working boys.</p></div>
+<div class="svc"><span class="ic" aria-hidden="true">🛏️</span><h3>PGs and rooms</h3><p>Single, double and shared rooms with the facilities you choose.</p></div>
+<div class="svc"><span class="ic" aria-hidden="true">🏨</span><h3>Hotels</h3><p>Hotel stays for visitors, in the part of the city you want to be in.</p></div>
+<div class="svc"><span class="ic" aria-hidden="true">🏡</span><h3>Homestays and short stays</h3><p>A home-like stay for a few days or a few weeks.</p></div>
+<div class="svc big"><span class="ic" aria-hidden="true">🔑</span><h3>Rental properties and property deals</h3><p>Flats, rooms and other properties to rent, buy or sell across all locations in Varanasi. Tell us your budget and we’ll guide you through the deal.</p></div>
+</div>
+</div>
+</section>
+
+<section id="facilities" class="facil">
+<div class="wrap">
+<div class="sh"><h2>Minimum budget, maximum facilities</h2><p>Choose exactly what you need. You don’t have to pay for what you don’t use.</p></div>
+<div class="fgrid">
+<div class="f">AC rooms<span>For hot Varanasi summers</span></div>
+<div class="f">Non-AC rooms<span>The budget-friendly option</span></div>
+<div class="f">Wi-Fi<span>Or a room without it, if you prefer</span></div>
+<div class="f">Laundry service<span>One less thing to manage</span></div>
+<div class="f">Safe environment<span>Especially for girls’ hostels</span></div>
+<div class="f">All locations<span>Across Varanasi city</span></div>
+<div class="f">Flexible stay<span>Short stay or long term</span></div>
+<div class="f">First-month offer<span>10% discount at our hostels</span></div>
+</div>
+</div>
+</section>
+
+<section id="gallery" class="facil">
+<div class="wrap">
+<div class="sh"><h2>A look at the stays we offer</h2><p>Hostels, hotel rooms, homestays, flats and property deals across Varanasi.</p></div>
+<div class="gal" id="gal"></div>
+</div>
+</section>
+
+<section id="areas">
+<div class="wrap">
+<div class="sh"><h2>Stays near coaching and institutes</h2><p>Varanasi’s main coaching areas are Lanka, Durgakund, Ravindrapuri and Sigra. We help you find a place close to your class, so you spend less time travelling.</p></div>
+<h3 class="ah">Coaching and institute areas</h3>
+<div class="ar"><span>Lanka (near BHU)</span><span>Durgakund</span><span>Ravindrapuri</span><span>Sigra</span><span>Mahmoorganj</span><span>Naria</span><span>Nagwa</span><span>Bhelupur</span></div>
+<h3 class="ah">Hotels and homestays across the city</h3>
+<div class="ar"><span>Godowlia</span><span>Dashashwamedh Ghat</span><span>Assi Ghat</span><span>Varanasi Cantt (railway station)</span><span>Sarnath</span><span>Lahurabir</span><span>Sigra</span><span>Lanka</span></div>
+<p style="color:var(--mute)">Don’t see your area? We cover all of Varanasi. Ask us.</p>
+</div>
+</section>
+
+<section id="videos">
+<div class="wrap">
+<div class="sh"><h2>See it before you book</h2><p>Our YouTube channel, Charismatic Vlogs, shows real places in Varanasi so you know what to expect.</p></div>
+<div class="videos">
+<a class="vid" href="https://youtu.be/HEAqx-xbkPo" target="_blank" rel="noopener"><div class="thumb"><span>▶</span><img src="https://i.ytimg.com/vi/HEAqx-xbkPo/hqdefault.jpg" alt=""><b>Watch on YouTube</b></div><div class="t"><span class="vt">Girls’ hostel</span><h3>Safest and secure girls’ hostel in Varanasi</h3><p>A look at what makes a hostel safe for girls.</p></div></a>
+<a class="vid" href="https://youtu.be/Z7-V16UMxVk" target="_blank" rel="noopener"><div class="thumb"><span>▶</span><img src="https://i.ytimg.com/vi/Z7-V16UMxVk/hqdefault.jpg" alt=""><b>Watch on YouTube</b></div><div class="t"><span class="vt">Boys and girls</span><h3>Affordable hostels in Varanasi for boys and girls</h3><p>Good rooms that don’t break your budget.</p></div></a>
+<a class="vid" href="https://youtu.be/d4Wv-bS3YMs" target="_blank" rel="noopener"><div class="thumb"><span>▶</span><img src="https://i.ytimg.com/vi/d4Wv-bS3YMs/hqdefault.jpg" alt=""><b>Watch on YouTube</b></div><div class="t"><span class="vt">Hotels and property</span><h3>Hotels, homestays, rentals and property deals</h3><p>Everything else you may need in the city.</p></div></a>
+</div>
+</div>
+</section>
+
+<section id="about" style="padding-top:0">
+<div class="wrap about">
+<img src="data:image/jpeg;base64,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" alt="Anup Yadav">
+<div><h2 style="font-size:clamp(26px,4vw,38px)">Hi, I’m Anup Yadav</h2><p style="color:var(--mute);max-width:36em">Charismatic Vlogs is where I share our journey as we travel and explore. Through GenZ Stays, I help students, professionals and travelers find safe, comfortable places in Varanasi, and I show you everything on camera first.</p></div>
+</div>
+</section>
+
+<section id="tours" style="padding-top:0">
+<div class="wrap">
+<div class="soon">
+<div><h2>India and Nepal tours are coming soon</h2><p>We’re planning travel packages and will announce them on YouTube and Instagram first. Want to hear when they launch?</p><a class="btn" href="https://wa.me/919057890658?text=Hi%2C%20please%20tell%20me%20when%20your%20India%20and%20Nepal%20tours%20launch." target="_blank" rel="noopener">Get notified</a></div>
+<div class="places" aria-label="Planned destinations"><span>Varanasi</span><span>India</span><span>Nepal</span><span>More soon</span></div>
+</div>
+</div>
+</section>
+
+<section id="social" style="padding-top:0">
+<div class="wrap">
+<div class="ig">
+<div><h2>Follow Charismatic Vlogs</h2><p>New videos, reels and updates on both platforms.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="icb igb" href="https://www.instagram.com/charismaticvlogs" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+<a class="icb ytb" href="https://www.youtube.com/@ANUPYADAV63878" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#yt"/></svg>YouTube</a>
+<!-- Replace these two links with your real LinkedIn and X profile URLs -->
+<a class="icb lib" href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#li"/></svg>LinkedIn</a>
+<a class="icb xb" href="https://x.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#x"/></svg>X</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="reviews" class="facil">
+<div class="wrap">
+<div class="sh"><h2>What our guests say</h2><p>Students, parents and travelers who stayed with GenZ Stays.</p></div>
+<div class="rv" id="rv" tabindex="0" aria-label="Guest reviews"></div>
+</div>
+</section>
+
+<section id="faq" style="padding-top:0">
+<div class="wrap" style="max-width:780px">
+<div class="sh"><h2>Common questions</h2></div>
+<details><summary>Which areas of Varanasi do you cover?</summary><p>We work across all locations in Varanasi. Tell us your preferred area when you message us.</p></details>
+<details><summary>Is there a discount?</summary><p>Yes, our hostels offer 10% off for the first month.</p></details>
+<details><summary>Can I choose AC or Wi-Fi?</summary><p>Yes. We have AC and non-AC rooms, and options with or without Wi-Fi and laundry, so you pay for what you need.</p></details>
+<details><summary>I own a hostel, PG, flat or homestay. Can you promote it?</summary><p>Yes. We take promotion enquiries for hostels, PGs, flats, rooms, homestays and coaching centres. Message us on WhatsApp.</p></details>
+<details><summary>What is the difference between GenZ Stays and Charismatic Vlogs?</summary><p>GenZ Stays is our hostel brand. Charismatic Vlogs is our YouTube and social media brand where we show our work.</p></details>
+</div>
+</section>
+
+<section style="padding:0 0 72px"><div class="wrap"><div class="cta"><h2>Ready to find your stay in Varanasi?</h2><p>Tell us your budget and area. We’ll share the best options on WhatsApp.</p><a class="btn" href="https://wa.me/919057890658" target="_blank" rel="noopener">Get started on WhatsApp</a>
+<div class="sts"><div><b>10%</b><small>off the first month at our hostels</small></div><div><b>3</b><small>video guides to see our stays</small></div><div><b>8+</b><small>coaching areas covered</small></div></div></div></div></section>
+
+<section id="contact" style="padding-top:0">
+<div class="wrap contact">
+<div class="cl">
+<div class="sh"><h2>Let’s find your place</h2><p>Message us with your budget and area. We usually reply fastest on WhatsApp.</p></div>
+<a href="https://wa.me/919057890658" target="_blank" rel="noopener">WhatsApp: 9057890658<small>Fastest way to reach us</small></a>
+<a href="tel:+919057890658">Call: 9057890658</a>
+<a href="mailto:byrinkujishorttrickschannel@gmail.com">byrinkujishorttrickschannel@gmail.com<small>For queries and promotions</small></a>
+</div>
+<form class="c" id="cform">
+<label for="n">Your name</label><input type="text" id="n" required autocomplete="name">
+<label for="m">Your message</label><textarea id="m" rows="4" placeholder="Budget, area, move-in date…" required></textarea>
+<button class="btn wa" type="submit" style="margin-top:16px;width:100%">Send on WhatsApp</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="fc">
+<div><h4>Charismatic Vlogs × GenZ Stays</h4><p style="opacity:.85;margin:0 0 12px">Safe, affordable stays and property help across Varanasi.</p><span class="fi"><a href="https://www.instagram.com/charismaticvlogs" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#ig"/></svg></a><a href="https://www.youtube.com/@ANUPYADAV63878" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#yt"/></svg></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#li"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#x"/></svg></a></span></div>
+<div><h4>Explore</h4><a href="#stays">Stays</a><a href="#gallery">Gallery</a><a href="#areas">Areas</a><a href="#reviews">Reviews</a><a href="#videos">Videos</a></div>
+<div><h4>Stays</h4><a href="#stays">Girls’ hostels</a><a href="#stays">Boys’ hostels</a><a href="#stays">PGs and rooms</a><a href="#stays">Hotels and homestays</a><a href="#stays">Property deals</a></div>
+<div><h4>Contact</h4><a href="https://wa.me/919057890658">WhatsApp: 9057890658</a><a href="tel:+919057890658">Call: 9057890658</a><a href="mailto:byrinkujishorttrickschannel@gmail.com">byrinkujishorttrickschannel@gmail.com</a></div>
+<div class="fb">© 2026 Charismatic Vlogs · GenZ Stays, Varanasi</div></div></div></footer>
+<a class="btn wa fab" href="https://wa.me/919057890658" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">Chat on WhatsApp</a>
+
+<script>
+var NUM="919057890658";
+var root=document.documentElement,tg=document.getElementById("tg");
+function isDark(){var t=root.getAttribute("data-theme");return t?t=="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+function paint(){tg.textContent=isDark()?"☀️":"🌙";tg.setAttribute("aria-pressed",isDark())}
+try{var sv=localStorage.getItem("theme");if(sv)root.setAttribute("data-theme",sv)}catch(e){}
+paint();
+tg.addEventListener("click",function(){var n=isDark()?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}paint()});
+var MQ=["Girls’ hostels","Boys’ hostels","PGs","Hotels","Homestays","Rooms and flats","Property deals","Lanka","Durgakund","Ravindrapuri","Sigra","Godowlia","Assi Ghat","Sarnath"];
+var mh=MQ.map(function(m){return"<span>"+m+"</span>"}).join("");
+document.getElementById("mqi").innerHTML=mh+mh;
+var win="";for(var r=0;r<3;r++)for(var c=0;c<4;c++)win+='<rect class="tw tw'+((r+c)%3+1)+'" x="'+(112+c*30)+'" y="'+(72+r*26)+'" width="16" height="14" fill="#FFD76A"/>';
+var TH=['<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="ta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1F5E"/><stop offset="1" stop-color="#7A56C8"/></linearGradient></defs><rect width="320" height="180" fill="url(#ta)"/><circle class="bob" cx="262" cy="38" r="17" fill="#FFF3C4"/><circle cx="40" cy="30" r="2" fill="#fff"/><circle cx="90" cy="18" r="1.5" fill="#fff"/><circle cx="200" cy="26" r="2" fill="#fff"/><rect x="100" y="56" width="130" height="124" rx="4" fill="#12163F"/>'+win+'<rect x="155" y="140" width="22" height="40" fill="#FFB020"/></svg>',
+'<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9F43"/><stop offset="1" stop-color="#F7678C"/></linearGradient></defs><rect width="320" height="180" fill="url(#tb)"/><circle class="bob" cx="160" cy="104" r="40" fill="#FFE9A8"/><polygon points="0,110 320,110 320,180 0,180" fill="#2D3A8C"/><path d="M0 118h320M0 130h320M0 144h320" stroke="#ffffff33" stroke-width="2"/><polygon points="0,180 0,120 80,120 110,180" fill="#8A5CF6"/><polygon points="320,180 320,120 240,120 210,180" fill="#8A5CF6"/><polygon points="130,150 190,150 180,162 140,162" fill="#FFB020"/></svg>',
+'<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="tc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3347E0"/><stop offset="1" stop-color="#FFB86B"/></linearGradient></defs><rect width="320" height="180" fill="url(#tc)"/><circle class="bob" cx="240" cy="90" r="26" fill="#FFF3C4"/><polygon points="40,130 40,78 52,60 64,78 64,130" fill="#1A1F4D"/><polygon points="90,130 90,92 104,70 118,92 118,130" fill="#1A1F4D"/><rect x="130" y="100" width="70" height="30" fill="#1A1F4D"/><polygon points="150,100 165,74 180,100" fill="#1A1F4D"/><rect y="130" width="320" height="50" fill="#141A45"/><path d="M0 146h320M0 160h320" stroke="#ffffff22" stroke-width="2"/><polygon points="220,156 270,156 260,168 230,168" fill="#FFB020"/></svg>'];
+[].slice.call(document.querySelectorAll(".thumb")).forEach(function(t,i){t.insertAdjacentHTML("afterbegin",TH[i]||TH[0])});
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+[].slice.call(document.querySelectorAll(".sh,.svc,.f,.vid,.gal figure,details,.ig,.soon,.cta,.about,.ar")).forEach(function(el,i){el.classList.add("rv2");el.style.transitionDelay=((i%4)*70)+"ms";io.observe(el)})}
+
+function room(w,b,a,l){return '<svg viewBox="0 0 300 190" role="img" aria-label="'+l+'"><rect width="300" height="190" fill="'+w+'"/><rect y="150" width="300" height="40" fill="#0002"/><rect x="200" y="30" width="70" height="60" rx="4" fill="#bfe6f2" stroke="'+a+'" stroke-width="5"/><path d="M235 30v60M200 60h70" stroke="'+a+'" stroke-width="3"/><rect x="30" y="95" width="150" height="55" rx="6" fill="'+b+'"/><rect x="36" y="82" width="40" height="28" rx="8" fill="#fff"/><rect x="24" y="85" width="12" height="75" rx="3" fill="'+a+'"/><rect x="204" y="130" width="60" height="20" fill="'+a+'"/><circle cx="234" cy="110" r="12" fill="#FFD76A"/></svg>'}
+function bld(s,b,a,l,t){var o='<svg viewBox="0 0 300 190" role="img" aria-label="'+l+'"><rect width="300" height="190" fill="'+s+'"/><rect y="165" width="300" height="25" fill="#0002"/>';
+if(t=="h"){o+='<polygon points="60,85 150,30 240,85" fill="'+a+'"/><rect x="75" y="85" width="150" height="80" fill="'+b+'"/><rect x="140" y="120" width="30" height="45" fill="'+a+'"/><rect x="95" y="100" width="30" height="28" fill="#bfe6f2"/><rect x="185" y="100" width="30" height="28" fill="#bfe6f2"/>'}
+else{o+='<rect x="90" y="25" width="120" height="140" fill="'+b+'"/>';for(var r=0;r<3;r++)for(var c=0;c<3;c++)o+='<rect x="'+(102+c*36)+'" y="'+(38+r*34)+'" width="22" height="22" fill="#bfe6f2"/>';o+='<rect x="140" y="135" width="20" height="30" fill="'+a+'"/>';
+if(t=="p")o+='<rect x="228" y="108" width="62" height="30" rx="4" fill="'+a+'"/><rect x="256" y="138" width="6" height="27" fill="'+a+'"/><text x="259" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">DEAL</text>'}
+return o+'</svg>'}
+var G=[["Girls’ hostel room",room("#F8E1EA","#E58FB0","#8C3B5E","Girls’ hostel room")],["Boys’ hostel room",room("#DCE8FA","#4A78C2","#1F3F7A","Boys’ hostel room")],["Hotel room",room("#F6EAD0","#C9972B","#7A5A12","Hotel room")],["Homestay",bld("#CFE9F1","#F2E3C6","#B5532F","Homestay","h")],["Rooms and flats on rent",bld("#D9E2F2","#E8DCC8","#2F6F8F","Rooms and flats on rent","f")],["Property deals",bld("#E3EBD9","#D8D2C4","#0B7285","Property deals","p")]];
+document.getElementById("gal").innerHTML=G.map(function(g){return "<figure>"+g[1]+"<figcaption>"+g[0]+"</figcaption></figure>"}).join("");
+var R=[["Aarti","UPSC aspirant, Ravindrapuri","Felt safe from the first day. The staff are helpful and the area is calm for studying."],["Rahul","Student, Lanka","Good room at a fair price, and close to my coaching. Wi-Fi worked well for online classes."],["Priya’s father","Parent","We were worried about sending our daughter to another city. The security here gave us peace of mind."],["Sneha","Student, Durgakund","Clean rooms and laundry service saved me a lot of time during exam season."],["Vikash","SSC aspirant, Sigra","Budget-friendly and no hidden charges. I chose a non-AC room and it was comfortable."],["Neha","Working professional","Quiet, clean and easy to reach. A great option for working women."],["Amit","Traveler from Delhi","Found a homestay through Charismatic Vlogs. It felt like staying with family."],["Pooja","Student, Naria","AC room, good Wi-Fi and helpful people. I would recommend it to friends."],["Ravi","Property owner","They helped me list my flat and found a tenant quickly. Clear and honest communication."],["Kunal","Student, Nagwa","Saw the hostel on YouTube first, and what I saw matched what I got."]];
+document.getElementById("rv").innerHTML=R.map(function(r){return '<blockquote><div class="s" aria-label="5 stars">★★★★★</div><p>'+r[2]+'</p><cite>'+r[0]+'</cite><small>'+r[1]+'</small></blockquote>'}).join("");
+
+function open_(t){window.open("https://wa.me/"+NUM+"?text="+encodeURIComponent(t),"_blank","noopener")}
+document.getElementById("finder").addEventListener("submit",function(e){
+e.preventDefault();
+var x=[].slice.call(this.querySelectorAll(".chips input:checked")).map(function(i){return i.value});
+var a=document.getElementById("area").value.trim();
+var t="Hi GenZ Stays! I’m looking for a "+document.getElementById("kind").value.toLowerCase()+" for "+document.getElementById("who").value.toLowerCase()+" in Varanasi. Room type: "+document.getElementById("ac").value+"."+(x.length?" I need: "+x.join(", ")+".":"")+(a?" Preferred area: "+a+".":"")+" Please share options and prices.";
+open_(t)});
+document.getElementById("cform").addEventListener("submit",function(e){
+e.preventDefault();
+open_("Hi, I’m "+document.getElementById("n").value.trim()+". "+document.getElementById("m").value.trim())});
+</script>
+</body>
+</html>
